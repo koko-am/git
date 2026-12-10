@@ -1,4 +1,4 @@
-#include "MiniGitApp.h"
+#include "Git.h"
 
 #include <algorithm>
 #include <cctype>

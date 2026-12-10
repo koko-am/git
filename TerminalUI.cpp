@@ -1,4 +1,4 @@
-#include "MiniGitApp.h"
+#include "Git.h"
 
 #include <iostream>
 
@@ -15,7 +15,7 @@ bool MiniGitApp::readCommand(string& command) {
 
 void MiniGitApp::printBanner() const {
     cout << "\n+--------------------------------------------------+\n";
-    cout << "|                 M-GIT WORKSPACE                 |\n";
+    cout << "|                   GIT WORKSPACE                 |\n";
     cout << "|          Lightweight Version Control            |\n";
     cout << "+--------------------------------------------------+\n";
     cout << "  Type 'help' to see commands. Type 'exit' to quit.\n";
